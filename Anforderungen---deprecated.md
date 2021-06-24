@@ -1,3 +1,5 @@
+**deprecated**
+
 * **Kampfsystem**
   * Verschiedene Waffen (Unterschiedlich in Schaden, Geschwindigkeit etc.)
   * Hit Detection (Sowohl Schüsse als auch Spieler + NPCs Kollisionen)
